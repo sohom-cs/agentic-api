@@ -5,6 +5,8 @@ mod model_capabilities;
 pub mod multi_agent_contract;
 #[path = "responses/multi_agent_stateless.rs"]
 mod multi_agent_stateless;
+#[path = "responses/prefix_continuity.rs"]
+mod prefix_continuity;
 #[path = "responses/prompt_cache_breakpoints.rs"]
 mod prompt_cache_breakpoints;
 #[path = "responses/prompt_cache_options.rs"]
